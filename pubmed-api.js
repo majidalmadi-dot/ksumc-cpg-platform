@@ -14,7 +14,7 @@
 // ============================================================
 // CONFIGURATION
 // ============================================================
-const NCBI_API_KEY = ''; // Optional: register at NCBI for 10 req/sec instead of 3
+const NCBI_API_KEY = '870f9cf0aeb9b3143e2c0259505e4c294208'; // Optional: register at NCBI for 10 req/sec instead of 3
 const PUBMED_BASE = 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils';
 const CROSSREF_BASE = 'https://api.crossref.org/works';
 
