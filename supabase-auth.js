@@ -12,8 +12,8 @@
 // ============================================================
 // CONFIGURATION — Replace with your Supabase project credentials
 // ============================================================
-const SUPABASE_URL = 'https://YOUR_PROJECT_ID.supabase.co';
-const SUPABASE_ANON_KEY = 'YOUR_ANON_KEY_HERE';
+const SUPABASE_URL = 'https://kzlxxhivkeilkzammkid.supabase.co';
+const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imt6bHh4aGl2a2VpbGt6YW1ta2lkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzM4OTEzMTQsImV4cCI6MjA4OTQ2NzMxNH0.p6wuMN62GcIySK5tX3Xg_47_zuVEyKjAxBl0XkXRbQQ';
 
 // ============================================================
 // Initialize Supabase Client
